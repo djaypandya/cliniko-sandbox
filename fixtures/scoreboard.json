@@ -1,0 +1,8 @@
+{
+  "week": "Monday to Sunday in clinic time",
+  "arrival": "attended / (attended + did not arrive)",
+  "rebooking": "recent with future booking / recent after discharge exclusions",
+  "gap_fill": "marked replacements / cancelled slots, fixture proxy only",
+  "replaced_cancellation_numbers": [1, 4, 10, 20, 21, 32, 45, 50, 64, 70, 72, 81],
+  "recall_done": "done / all recalls"
+}
