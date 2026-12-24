@@ -8,6 +8,7 @@ Public repo djaypandya/cliniko-sandbox. Fake data only. Never paste live Cliniko
 
 ## Decisions so far
 - Destination and public repo: locked Thu 24 Dec 2026.
+- Sandbox seed: 1 fake physio clinic, 2 sites, 4 practitioners, 60 fake patients, 90 days past, 30 days future, cancellations, no-shows, unpaid invoices, gaps. Locked Thu 24 Dec 2026.
 
 ## Tickets
 1. Sandbox seed design: fake clinic, practitioners, patients, past and future appointments, invoices, cancellations, no-shows.
