@@ -1,0 +1,10 @@
+item,minutes,online,expected,website,billable,product
+Initial,45,yes,210,200,210,
+Follow up,30,yes,90,90,90,
+Review,20,yes,125,125,115,
+Telehealth,30,no,100,100,100,
+Class,60,yes,35,35,35,
+Class pack,,,300,300,300,280
+Tape,,,12,12,,12
+Brace,,,55,55,,55
+Heat pack,,,20,20,,20
